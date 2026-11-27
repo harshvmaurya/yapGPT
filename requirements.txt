@@ -1,0 +1,6 @@
+streamlit>=1.39
+python-dotenv
+langchain-core
+langchain-groq
+langgraph
+langgraph-checkpoint-sqlite
