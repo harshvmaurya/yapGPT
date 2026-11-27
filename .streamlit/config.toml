@@ -1,11 +1,9 @@
-
 [theme]
 base = "light"
 primaryColor = "#FFDE59"
 backgroundColor = "#FFF3DC"
 secondaryBackgroundColor = "#FFFFFF"
 textColor = "#171717"
-borderColor = "#171717"
 font = "sans serif"
 
 [theme.sidebar]
@@ -13,4 +11,3 @@ backgroundColor = "#FFDE59"
 secondaryBackgroundColor = "#FFF9ED"
 textColor = "#171717"
 primaryColor = "#FF90C2"
-borderColor = "#171717"
