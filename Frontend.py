@@ -1,4 +1,4 @@
-"""yapGPT: neo-brutalist Streamlit interface with login and isolated chats."""
+
 
 import html
 
